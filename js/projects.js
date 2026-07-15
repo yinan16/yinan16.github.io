@@ -31,7 +31,7 @@ const projects = [
     description: "Building LLM-powered multimodal systems for human-centric decision-making in safety-critical domains such as healthcare."
   },
   {
-    title: "AIcares: Advancing Heart Failure Management through AI-Driven Telemonitoring in Specialized Home Care Setting",
+    title: "AIcare: Advancing Heart Failure Management through AI-Driven Telemonitoring in Specialized Home Care Setting",
     years: "2024–2027",
     funder: "VINNOVA",
     status: "active",
