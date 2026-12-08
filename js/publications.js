@@ -4,6 +4,90 @@ const publications = [
   // --- Journals ---
   {
     year: 2026,
+    title: "Large Language Models Aligned With Medical Experts on Established Topics but Were Less Aligned on Emerging or Debated Topics in Posterolateral Corner Treatment: An Artificial Intelligence-Augmented Delphi Study",
+    authors: "Yinan Yu, Luke V. Tollefson, Robert F. LaPrade, Jorge Chahla, Felix C. Oettl, Kristian Samuelsson, Robert Feldt",
+    venue: "Arthroscopy, Sports Medicine, and Rehabilitation",
+    volume: null,
+    pages: "e70086",
+    doi: "10.1002/ars2.70086",
+    type: "journal",
+    tags: ["LLM"],
+    domain: ["Medicine"]
+  },
+  {
+    year: 2026,
+    title: "How far can a surrogate travel? Mapping cross-climate transferability of building energy surrogates considering limited data budget",
+    authors: "Xinyue Wang, Yinan Yu, Narjes Abbasabadi, Robin Teigland, Alexander Hollberg",
+    venue: "Energy Reports",
+    volume: "16",
+    pages: "109934",
+    doi: "10.1016/j.egyr.2026.109934",
+    type: "journal",
+    tags: ["ML/DL"],
+    domain: ["Building & Construction"]
+  },
+  {
+    year: 2026,
+    title: "No significant differences between large language model prompting strategies and human experts in summarisation of ‘the formal EU–US meniscus rehabilitation consensus: An ESSKA-AOSSM-AASPT Initiative’",
+    authors: "Jakob Lindskog, Felix Öttl, Yinan Yu, Mark V. Paterno, Airelle Giordano, Alexandre Rambaud, Robert Prill, Aleksandra Królikowska, Kristian Samuelsson, Eric Hamrin Senorski",
+    venue: "Journal of Experimental Orthopaedics",
+    volume: "13(4)",
+    pages: "e70964",
+    doi: "10.1002/jeo2.70964",
+    type: "journal",
+    tags: ["LLM"],
+    domain: ["Medicine"]
+  },
+  {
+    year: 2026,
+    title: "Large language models show distinct multidimensional performance profiles and variable reproducibility in consensus-based bone stress injury",
+    authors: "Silvia Gandini, Jakob Lindskog, Yinan Yu, Felix Öttl, Richard Willy, Paolo Emilio Adami, Francesco Della Villa, Stefano Di Paolo, Fabio Bonsanto, Stefano Mazzoni, Francesco Feletti, Kristian Samuelsson, Eric Hamrin Senorski",
+    venue: "Journal of Experimental Orthopaedics",
+    volume: "13(4)",
+    pages: "e70939",
+    doi: "10.1002/jeo2.70939",
+    type: "journal",
+    tags: ["LLM"],
+    domain: ["Medicine"]
+  },
+  {
+    year: 2026,
+    title: "Guideline-augmented prompting improves comparative preference and response consistency of large language model outputs for orthopaedic anaesthesia questions: A controlled prompting study",
+    authors: "Anita Széll, Yinan Yu, Jacob F. Oeding, Felix C. Oettl, Adam Piasecki, Keti Dalla, Tobias Siöland, Mathias Hård af Segerstad, Fredrik Olsen, Peter Larsson, Stefano Zaffagnini, Kristian Samuelsson, Fredrik Hessulf",
+    venue: "Journal of Experimental Orthopaedics",
+    volume: "13(4)",
+    pages: "e70922",
+    doi: "10.1002/jeo2.70922",
+    type: "journal",
+    tags: ["LLM"],
+    domain: ["Medicine"]
+  },
+  {
+    year: 2026,
+    title: "Artificial intelligence in orthopaedics should be built with surgeons, not just for them!",
+    authors: "Felix C. Oettl, Bálint Zsidai, Jacob F. Oeding, Ting Cong, Elmar Herbst, Gergely Pánics, Philipp W. Winkler, Volker Musahl, Eric Hamrin Senorski, Romain Seil, Christophe Ley, Yinan Yu, Thomas Tischer, Stefano Zaffagnini, Umile Giuseppe Longo, Michael T. Hirschmann, Michael Hantes, Kristian Samuelsson, ESSKA AI Committee",
+    venue: "Journal of Experimental Orthopaedics",
+    volume: "13(4)",
+    pages: "e70920",
+    doi: "10.1002/jeo2.70920",
+    type: "journal",
+    tags: ["ML/DL"],
+    domain: ["Medicine"]
+  },
+  {
+    year: 2026,
+    title: "Artificial intelligence and machine learning in sports medicine: mapping clinical tasks and assessing clinical maturity - a scoping review",
+    authors: "Jakob Lindskog, Kristian Heder Ternell, Yinan Yu, Ida Lindman, Kristian Samuelsson, Eric Hamrin Senorski",
+    venue: "BMC Medical Informatics and Decision Making",
+    volume: "26(1)",
+    pages: "212",
+    doi: "10.1186/s12911-026-03615-w",
+    type: "journal",
+    tags: ["ML/DL"],
+    domain: ["Medicine"]
+  },
+  {
+    year: 2026,
     title: "Evaluation of Global Data for National-Scale Soil Depth Mapping in Data-Scarce Regions: A Case Study from Sri Lanka",
     authors: "Ebrahim Jahanshiri, Eranga M. Wimalasiri, Yinan Yu, Ranjith B. Mapa",
     venue: "Soil Systems",
@@ -177,6 +261,42 @@ const publications = [
     domain: ["Automotive"]
   },
   // --- Preprints ---
+  {
+    year: 2026,
+    title: "Build or Adopt? Custom-Built vs. General-Purpose LLM Agent Harnesses for Automotive GUI Testing",
+    authors: "Arsham Gholamzadeh Khoee, Ruyu Fu, Jiaqi Wei, Ruikun Deng, Robert Feldt, Dhasarathy Parthasarathy, Yinan Yu",
+    venue: "arXiv preprint",
+    volume: "abs/2610.33636",
+    pages: null,
+    doi: "10.48550/arXiv.2610.33636",
+    type: "preprint",
+    tags: ["LLM", "Software Engineering"],
+    domain: ["Automotive"]
+  },
+  {
+    year: 2026,
+    title: "Development of tools for all-cause mortality prediction in heart failure patients: a systematic review",
+    authors: "Erik Aerts, Annika Rosengren, Martin Lindgren, Martin Adiels, Yinan Yu, Helen Sjöland",
+    venue: "arXiv preprint",
+    volume: "abs/2611.03665",
+    pages: null,
+    doi: "10.48550/arXiv.2611.03665",
+    type: "preprint",
+    tags: ["ML/DL"],
+    domain: ["Medicine"]
+  },
+  {
+    year: 2026,
+    title: "AI-based detection of worsening heart failure from low-resolution telemonitoring data",
+    authors: "Erik Aerts, Yinan Yu, Annika Rosengren, Michael Fu, Martin Lindgren, Falk Dippel, Martin Adiels, Helen Sjöland",
+    venue: "arXiv preprint",
+    volume: "abs/2609.29742",
+    pages: null,
+    doi: "10.48550/arXiv.2609.29742",
+    type: "preprint",
+    tags: ["ML/DL", "Time Series"],
+    domain: ["Medicine"]
+  },
   {
     year: 2026,
     title: "Topology-Aware Reasoning over Incomplete Knowledge Graph with Graph-Based Soft Prompting",
